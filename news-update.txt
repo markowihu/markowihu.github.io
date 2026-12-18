@@ -10,18 +10,18 @@
     <p>That visual dialogue was the driving theme behind <strong><a href="https://markowihu.es/fotowalk-2026-en.html#fotowalk-2026-en">Foto Walk 2026</a></strong> in central Alicante, the international photo walk initiative by <em>Fotoapp.co</em> that I had the pleasure of organising and co-hosting in September with my photography colleague Lev. Working around the theme of <em>Contrast</em> — light against shadow, old against new — we led an enthusiastic group of photographers through the streets and squares of the historic centre in a lively, collaborative morning session.</p>
 
     <p>Drawing on photographs from that walk as well as wider city work — more of which can be seen in my <a href="https://www.flickr.com/photos/markowihu/albums/72177720316895471/" target="_blank" rel="noopener">Alicante city gallery on Flickr</a> — I selected two monochrome images for the <strong>XIX Otoño Fotográfico en el Casco Antiguo de Alicante</strong>, organised by the University of Alicante’s photography association (<em>Escritores de Luces</em>, E.L.U.A.) in collaboration with Alicante City Council and the Municipal Housing Board:</p>
-
-    <div class="news-gallery-pair" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 2.25rem 0;">
+	
+	<div class="news-gallery-pair" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 2.25rem 0;">
         <figure style="margin: 0; text-align: center;">
-            <img src="images/noticias/mas-alla-del-maca.webp" alt="Más allá del MACA: monochrome street photograph outside the Museo de Arte Contemporáneo de Alicante in Plaza de Santa María" loading="lazy" style="max-width: 100%; height: auto; border-radius: 4px;">
+            <img src="images/noticias/noticia-1.webp" alt="Más allá del MACA: monochrome street photograph outside the Museo de Arte Contemporáneo de Alicante in Plaza de Santa María" loading="lazy" style="max-width: 100%; height: auto; border-radius: 4px;">
             <figcaption style="margin-top: 0.5rem; font-size: 0.9em; color: #555;"><em>Más allá del MACA</em> (Plaza de Santa María)</figcaption>
         </figure>
         <figure style="margin: 0; text-align: center;">
-            <img src="images/noticias/fornix-urbis.webp" alt="Fornix Urbis: monochrome architectural chiaroscuro study framing Plaza del Ayuntamiento through a stone archway" loading="lazy" style="max-width: 100%; height: auto; border-radius: 4px;">
+            <img src="images/noticias/noticia-2.webp" alt="Fornix Urbis: monochrome architectural chiaroscuro study framing Plaza del Ayuntamiento through a stone archway" loading="lazy" style="max-width: 100%; height: auto; border-radius: 4px;">
             <figcaption style="margin-top: 0.5rem; font-size: 0.9em; color: #555;"><em>Fornix Urbis</em> (Plaza del Ayuntamiento)</figcaption>
         </figure>
     </div>
-
+    
     <ul>
         <li><strong><em>Más allá del MACA</em> (Plaza de Santa María):</strong> A candid street scene outside MACA (the Museo de Arte Contemporáneo de Alicante, i.e. Contemporary Art Museum) contrasting the bold circular panels of its façade with the gestures of passers-by and visitors in the square.</li>
         <li><strong><em>Fornix Urbis</em> (Plaza del Ayuntamiento):</strong> An architectural chiaroscuro study in which a shadowed stone archway frames the bright open square and everyday movement beneath historic wrought-iron balconies.</li>
