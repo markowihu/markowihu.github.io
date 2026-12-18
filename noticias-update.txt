@@ -27,5 +27,7 @@
         <li><strong><em>Fornix Urbis</em> (Plaza del Ayuntamiento):</strong> Un estudio de claroscuro arquitectónico en el que un arco de piedra en sombra enmarca la plaza abierta y el movimiento cotidiano bajo balcones históricos de forja.</li>
     </ul>
 	<br>
+	<br>
+	
     <p>Tras el evento de anoche en el Palacio del Portalet (LAB15), la exposición vinculada en el Edificio Municipal El Claustro puede visitarse hasta principios de enero.</p>
 </article>

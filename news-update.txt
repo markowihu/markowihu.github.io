@@ -27,5 +27,7 @@
         <li><strong><em>Fornix Urbis</em> (Plaza del Ayuntamiento):</strong> An architectural chiaroscuro study in which a shadowed stone archway frames the bright open square and everyday movement beneath historic wrought-iron balconies.</li>
     </ul>
 	<br>
+	<br>
+	
     <p>Following last night’s event at Palacio del Portalet (LAB15), the accompanying exhibition at Edificio Municipal El Claustro is on view until early January.</p>
 </article>
