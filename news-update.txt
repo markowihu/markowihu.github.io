@@ -1,6 +1,6 @@
-<!-- DATE: 25th November 2026 -->
+<!-- DATE: 18th December 2026 -->
 <!-- ================================================================= -->
-<!-- NEWS ARTICLE: XIX OTOÑO FOTOGRÁFICO IN ALICANTE'S OLD QUARTER     -->
+<!-- NEWS ARTICLE: XIX OTOÑO FOTOGRÁFICO IN ALICANTE'S OLD QUARTER -->
 <!-- ================================================================= -->
 <article class="news-item" id="otono-fotografico-alicante-2026-en">
     <h3 class="news-title">LIGHT AND CONTRAST IN ALICANTE’S OLD QUARTER</h3>
@@ -11,15 +11,21 @@
 
     <p>Drawing on photographs from that walk as well as wider city work — more of which can be seen in my <a href="https://www.flickr.com/photos/markowihu/albums/72177720316895471/" target="_blank" rel="noopener">Alicante city gallery on Flickr</a> — I selected two monochrome images for the <strong>XIX Otoño Fotográfico en el Casco Antiguo de Alicante</strong>, organised by the University of Alicante’s photography association (<em>Escritores de Luces</em>, E.L.U.A.) in collaboration with Alicante City Council and the Municipal Housing Board:</p>
 
-    <div class="featured-image-container" st yle="text-align: center; margin: 2.5rem 0;">
-        <img src="images/news-featured.webp" alt="Official entry confirmation for Participant 51 in the XIX Otoño Fotográfico en el Casco Antiguo de Alicante | MarkOWiHu Photographer" loading="lazy" style="max-width: 100%; height: auto; border-radius: 4px;">
-        <p style="margin-top: 8px; font-size: 0.9em; color: #555;">Official entry confirmation for the XIX Otoño Fotográfico en el Casco Antiguo de Alicante.</p>
+    <div class="news-gallery-pair" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 2.25rem 0;">
+        <figure style="margin: 0; text-align: center;">
+            <img src="images/noticias/mas-alla-del-maca.webp" alt="Más allá del MACA: monochrome street photograph outside the Museo de Arte Contemporáneo de Alicante in Plaza de Santa María" loading="lazy" style="max-width: 100%; height: auto; border-radius: 4px;">
+            <figcaption style="margin-top: 0.5rem; font-size: 0.9em; color: #555;"><em>Más allá del MACA</em> (Plaza de Santa María)</figcaption>
+        </figure>
+        <figure style="margin: 0; text-align: center;">
+            <img src="images/noticias/fornix-urbis.webp" alt="Fornix Urbis: monochrome architectural chiaroscuro study framing Plaza del Ayuntamiento through a stone archway" loading="lazy" style="max-width: 100%; height: auto; border-radius: 4px;">
+            <figcaption style="margin-top: 0.5rem; font-size: 0.9em; color: #555;"><em>Fornix Urbis</em> (Plaza del Ayuntamiento)</figcaption>
+        </figure>
     </div>
 
     <ul>
-        <li><strong>• <em>Más allá del MACA</em> (Plaza de Santa María):</strong> A candid street scene outside MACA (the Museo de Arte Contemporáneo de Alicante, i.e. Contemporary Art Museum) contrasting the bold circular panels of its façade with the gestures of passers-by and visitors in the square.</li>
-        <li><strong>• <em>Fornix Urbis</em> (Plaza del Ayuntamiento):</strong> An architectural chiaroscuro study in which a shadowed stone archway frames the bright open square and everyday movement beneath historic wrought-iron balconies.</li>
+        <li><strong><em>Más allá del MACA</em> (Plaza de Santa María):</strong> A candid street scene outside MACA (the Museo de Arte Contemporáneo de Alicante, i.e. Contemporary Art Museum) contrasting the bold circular panels of its façade with the gestures of passers-by and visitors in the square.</li>
+        <li><strong><em>Fornix Urbis</em> (Plaza del Ayuntamiento):</strong> An architectural chiaroscuro study in which a shadowed stone archway frames the bright open square and everyday movement beneath historic wrought-iron balconies.</li>
     </ul>
 
-    <p>Both B&W entries now await the jury’s decision. The winners and selected works will be announced on 17 December 2026, the week before Christmas and coinciding with the opening of the exhibition at Edificio Municipal El Claustro.</p>
+    <p>Following last night’s event at Palacio del Portalet (LAB15), the accompanying exhibition at Edificio Municipal El Claustro is on view until early January.</p>
 </article>

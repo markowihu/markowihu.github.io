@@ -1,25 +1,31 @@
-<!-- DATE: 25 de noviembre de 2026 -->
+<!-- DATE: 18 de diciembre de 2026 -->
 <!-- ================================================================= -->
-<!-- NOTICIA: XIX OTOÑO FOTOGRÁFICO EN EL CASCO ANTIGUO DE ALICANTE    -->
+<!-- NEWS ARTICLE: XIX OTOÑO FOTOGRÁFICO EN EL CASCO ANTIGUO DE ALICANTE -->
 <!-- ================================================================= -->
 <article class="news-item" id="otono-fotografico-alicante-2026-es">
     <h3 class="news-title">LUZ Y CONTRASTE EN EL CASCO ANTIGUO DE ALICANTE</h3>
 
-    <p>El <em>Casco Antiguo</em> de Alicante posee una fotogenia particular que cobra vida cuando la luz baja del sol corta en diagonal sobre los muros de piedra, los imponentes arcos y las fachadas históricas. Su entramado urbano compacto reúne edificios centenarios a pocos pasos de intervenciones contemporáneas, y ofrece un escenario privilegiado tanto para la geometría arquitectónica como para la fotografía de calle espontánea.</p>
+    <p>El <em>Casco Antiguo</em> de Alicante tiene un carácter fotográfico muy marcado que cobra vida cuando la luz baja incide en diagonal sobre muros de piedra, arcadas imponentes y fachadas históricas. Su trama urbana compacta reúne edificios centenarios a pocos pasos de intervenciones contemporáneas, un escenario ideal tanto para la geometría arquitectónica como para la fotografía callejera espontánea.</p>
 
-    <p>Ese diálogo visual fue precisamente el eje temático del <strong><a href="https://markowihu.es/fotowalk-2026-es.html#fotowalk-2026-es">Foto Walk 2026</a></strong> en el centro de Alicante, la iniciativa internacional de caminatas fotográficas impulsada por <em>Fotoapp.co</em> que tuve el placer de organizar y codirigir en septiembre junto a mi compañero fotográfico Lev. Trabajando en torno al lema del <em>Contraste</em> — luz frente a sombra, lo antiguo frente a lo nuevo — recorrimos junto a un entusiasta grupo de fotógrafos las calles y plazas del centro histórico en una mañana muy participativa y colaborativa.</p>
+    <p>Ese diálogo visual fue el motor de <strong><a href="https://markowihu.es/fotowalk-2026-es.html#fotowalk-2026-es">Foto Walk 2026</a></strong> en el centro de Alicante, la iniciativa internacional de <em>Fotoapp.co</em> que tuve el gusto de organizar y coanfitrionar en septiembre junto a mi compañero fotógrafo Lev. Trabajando en torno al tema del <em>Contraste</em> —luz frente a sombra, lo antiguo frente a lo nuevo—, recorrimos calles y plazas del centro histórico en una mañana participativa y muy dinámica.</p>
 
-    <p>A partir de las fotografías tomadas durante aquel recorrido, así como de otros trabajos en la ciudad —de los cuales puede verse una muestra más amplia en mi <a href="https://www.flickr.com/photos/markowihu/albums/72177720316895471/" target="_blank" rel="noopener">galería de Alicante en Flickr</a>—, seleccioné dos imágenes en blanco y negro para participar en el <strong>XIX Otoño Fotográfico en el Casco Antiguo de Alicante</strong>, convocado por la asociación fotográfica de la Universidad de Alicante (<em>Escritores de Luces</em>, E.L.U.A.) en colaboración con el Ayuntamiento de Alicante y el Patronato Municipal de la Vivienda:</p>
+    <p>A partir de las fotografías de aquel recorrido y de mi trabajo urbano más amplio —del que hay más muestras en mi <a href="https://www.flickr.com/photos/markowihu/albums/72177720316895471/" target="_blank" rel="noopener">galería de Alicante en Flickr</a>—, seleccioné dos imágenes en blanco y negro para el <strong>XIX Otoño Fotográfico en el Casco Antiguo de Alicante</strong>, organizado por la asociación fotográfica de la Universidad de Alicante (<em>Escritores de Luces</em>, E.L.U.A.) en colaboración con el Ayuntamiento de Alicante y el Patronato Municipal de la Vivienda:</p>
 
-    <div class="featured-image-container" style="text-align: center; margin: 2.5rem 0;">
-        <img src="images/news-featured.webp" alt="Confirmación oficial de inscripción (participante n.º 51) en el XIX Otoño Fotográfico en el Casco Antiguo de Alicante | MarkOWiHu Fotógrafo" loading="lazy" style="max-width: 100%; height: auto; border-radius: 4px;">
-        <p style="margin-top: 8px; font-size: 0.9em; color: #555;">Confirmación oficial de inscripción en el XIX Otoño Fotográfico en el Casco Antiguo de Alicante.</p>
+    <div class="news-gallery-pair" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 2.25rem 0;">
+        <figure style="margin: 0; text-align: center;">
+            <img src="images/noticias/noticia-1.webp" alt="Más allá del MACA: fotografía callejera en blanco y negro frente al Museo de Arte Contemporáneo de Alicante en la Plaza de Santa María" loading="lazy" style="max-width: 100%; height: auto; border-radius: 4px;">
+            <figcaption style="margin-top: 0.5rem; font-size: 0.9em; color: #555;"><em>Más allá del MACA</em> (Plaza de Santa María)</figcaption>
+        </figure>
+        <figure style="margin: 0; text-align: center;">
+            <img src="images/noticias/noticia-2.webp" alt="Fornix Urbis: estudio arquitectónico de claroscuro en blanco y negro que encuadra la Plaza del Ayuntamiento a través de un arco de piedra" loading="lazy" style="max-width: 100%; height: auto; border-radius: 4px;">
+            <figcaption style="margin-top: 0.5rem; font-size: 0.9em; color: #555;"><em>Fornix Urbis</em> (Plaza del Ayuntamiento)</figcaption>
+        </figure>
     </div>
 
     <ul>
-        <li><strong>• <em>Más allá del MACA</em> (Plaza de Santa María):</strong> Una escena espontánea de calle frente al Museo de Arte Contemporáneo de Alicante (MACA) que contrapone los rotundos paneles circulares de su fachada con los gestos de los viandantes y visitantes en la plaza.</li>
-        <li><strong>• <em>Fornix Urbis</em> (Plaza del Ayuntamiento):</strong> Un estudio de claroscuro arquitectónico en el que un arco de piedra en sombra enmarca la luminosa plaza abierta y el tránsito cotidiano bajo los balcones históricos de hierro forjado.</li>
+        <li><strong><em>Más allá del MACA</em> (Plaza de Santa María):</strong> Una escena callejera espontánea frente al MACA (Museo de Arte Contemporáneo de Alicante) que contrapone los paneles circulares de su fachada con el gesto de viandantes y visitantes en la plaza.</li>
+        <li><strong><em>Fornix Urbis</em> (Plaza del Ayuntamiento):</strong> Un estudio de claroscuro arquitectónico en el que un arco de piedra en sombra enmarca la plaza abierta y el movimiento cotidiano bajo balcones históricos de forja.</li>
     </ul>
 
-    <p>Ambas obras en blanco y negro quedan ahora a la espera del fallo del jurado. Los premios y las obras seleccionadas se darán a conocer el 17 de diciembre de 2026, en la semana previa a la Navidad y coincidiendo con la inauguración de la exposición en el Edificio Municipal El Claustro.</p>
+    <p>Tras el evento de anoche en el Palacio del Portalet (LAB15), la exposición vinculada en el Edificio Municipal El Claustro puede visitarse hasta principios de enero.</p>
 </article>
