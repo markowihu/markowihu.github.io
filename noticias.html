@@ -12,6 +12,7 @@ lang_en_url: news.html#news-en
   • 28/09/2026: Configured lang_es_url and lang_en_url YAML front matter variables across contact.html, contacto.html, news.html, and noticias.html to enable smooth header language switching without defaulting to fallback targets.
   y 28/09/2026 - Soporte para etiqueta de fecha explícita DATE: DD Mon con respaldo HTTP 
   • 03/11/2026 - Integración del script MailerLite Universal (cuenta 2765262) y botón de suscripción para Noticias y Opiniones.
+  • 19/12/2026 - Estilos movidos a styles.css e ID de formulario específico ES
 
 -->
 <!DOCTYPE html>
@@ -48,10 +49,10 @@ lang_en_url: news.html#news-en
             <div id="news-date-container" class="news-date-stamp"></div>
                         
 			<div id="news-text-container" class="news-content-box">Cargando novedades...</div>
-			<!-- LOG DE CAMBIOS: Suscripción MailerLite (ES) -->
-			<div class="subscribe-callout" style="margin-top: 2.5rem; padding: 1.5rem; background-color: #f9f9f9; border: 1px dashed var(--border-color, #eeeeee); text-align: center; border-radius: 4px;">
-				<p style="margin-bottom: 0.75rem; font-weight: 600;">¡Suscríbase para recibir las últimas novedades, directamente de primera mano!</p>
-				<button class="ml-onclick-form" onclick="ml('show', '2765262', true)" style="background-color: var(--text-color, #111111); color: #ffffff; border: none; padding: 0.65rem 1.25rem; border-radius: 4px; font-weight: 600; cursor: pointer;">
+			<!-- LOG DE CAMBIOS: 19/12/2026 - Estilos movidos a styles.css, soporte táctil e ID de formulario específico ES -->
+			<div class="subscribe-callout">
+				<p>¡Suscríbase para recibir las últimas novedades, directamente de primera mano!</p>
+				<button class="ml-onclick-form" ontouchstart="" onclick="ml('show', 'xvD1QY', true)">
 					✉ Suscribirse a Noticias
 				</button>
 			</div>
