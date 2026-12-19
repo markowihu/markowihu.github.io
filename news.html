@@ -12,6 +12,7 @@ lang_es_url: noticias.html#noticias-es
   • 06/09/2026: Added YAML Front Matter to news.html and noticias.html. Replaced hardcoded header, nav, and footer containers with Jekyll Liquid include partials while preserving the dynamic fetch engine, Last-Modified HTTP date stamp script, and WebP image tags.
   • 28/09/2026: Configured lang_es_url and lang_en_url YAML front matter variables across contact.html, contacto.html, news.html, and noticias.html to enable smooth header language switching without defaulting to fallback targets. Support for explicit date tag DATE: DD Mon with HTTP Last-Modified fallback.
   • 03/11/2026: Integrated MailerLite Universal script and News & Views subscription call-out box.
+  • 19/12/2026: Moved subscription call-out styling to styles.css, added ontouchstart for mobile press feedback, and replaced Account ID with EN MailerLite Form ID.
   
 -->
 <!DOCTYPE html>
@@ -48,10 +49,10 @@ lang_es_url: noticias.html#noticias-es
             <div id="news-date-container" class="news-date-stamp"></div>
 
             <div id="news-text-container" class="news-content-box">Loading updates...</div>
-			<!-- LOG DE CAMBIOS: MailerLite Subscription (EN) -->
-			<div class="subscribe-callout" style="margin-top: 2.5rem; padding: 1.5rem; background-color: #f9f9f9; border: 1px dashed var(--border-color, #eeeeee); text-align: center; border-radius: 4px;">
-				<p style="margin-bottom: 0.75rem; font-weight: 600;">Would you like to receive occasional news updates?</p>
-				<button class="ml-onclick-form" onclick="ml('show', '2765262', true)" style="background-color: var(--text-color, #111111); color: #ffffff; border: none; padding: 0.65rem 1.25rem; border-radius: 4px; font-weight: 600; cursor: pointer;">
+			<!-- LOG DE CAMBIOS: 19/12/2026 - Moved subscribe styles to styles.css, added touch feedback, and replaced Account ID with EN Form ID -->
+			<div class="subscribe-callout">
+				<p>Would you like to receive occasional news updates?</p>
+				<button class="ml-onclick-form" ontouchstart="" onclick="ml('show', 'u34VCZ', true)">
 					✉ Subscribe to News
 				</button>
 			</div>
