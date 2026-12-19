@@ -17,12 +17,14 @@
    • 04/09/2026 - Estilos para enlaces de títulos y reducción de espacio vertical 
    • 05/09/26 - Update styles.css: enforce solid menu background opacity and boost dropdown contrast.
      Added explicit solid background-color (#ffffff) to nav container and dropdown sub-menu items across desktop and mobile viewports. 	 Elevated box-shadow depth to preserve contrast against dark background imagery.
-   • 30/09/2026 Site-wide main paragraph (line) and heading spacing active at line 644. Confirmed addition of main p, main h3, and main h4 margin rules at lines 644–659 in styles.css. This global selector handles paragraph spacing site-wide (including news updates).
+   • 30/09/2026 Confirmed addition of main p, main h3, and main h4 margin rules at lines 644–659 in styles.css. This global selector handles paragraph spacing site-wide (including news updates).
    • 07/10/2026 - Deduplicación completa de cuadrículas de fotos y elementos de galería and extension of Automatic vertical paragraph and heading spacing (to include H2) for main content sections.
    • 28/10/2026 - Overlay protection class to discourage right-clicks on select photo frames. Fixed stray comment syntax error and consolidated redundant vertical spacing overrides.
    • 29/10/2026 - Reusable featured dropdown item highlighting. 
-      • 18/11/2026 - Added 2x2 uncropped portrait grid rules (.bio-portrait-grid) for biography pages.
-         */
+   • 18/11/2026 - Added 2x2 uncropped portrait grid rules (.bio-portrait-grid) for biography pages.
+   • 19/12/2026 - Added styling and press states for news & noticias pages.
+	  
+*/
 
    
 :root {
@@ -630,3 +632,47 @@ nav ul li ul li a.menu-featured {
     }
 }
 
+/* LOG DE CAMBIOS: 19/12/2026 - MailerLite subscription box and button press states */
+.subscribe-callout {
+    margin-top: 2.5rem;
+    padding: 1.5rem;
+    background-color: #f9f9f9;
+    border: 1px dashed var(--border-color, #eeeeee);
+    text-align: center;
+    border-radius: 4px;
+}
+
+.subscribe-callout p {
+    margin-bottom: 0.75rem;
+    font-weight: 600;
+}
+
+.ml-onclick-form {
+    background-color: var(--text-color, #111111);
+    color: #ffffff;
+    border: none;
+    padding: 0.65rem 1.25rem;
+    border-radius: 4px;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.18);
+    transition: background-color 0.15s ease, transform 0.1s ease, box-shadow 0.1s ease;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.ml-onclick-form:hover {
+    background-color: #333333;
+}
+
+.ml-onclick-form:active {
+    background-color: #000000;
+    transform: translateY(2px) scale(0.98);
+    box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+}
+
+.ml-onclick-form:focus-visible {
+    outline: 2px solid var(--accent-color, #e60000);
+    outline-offset: 2px;
+}
