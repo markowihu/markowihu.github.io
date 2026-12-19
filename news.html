@@ -12,7 +12,7 @@ lang_es_url: noticias.html#noticias-es
   • 06/09/2026: Added YAML Front Matter to news.html and noticias.html. Replaced hardcoded header, nav, and footer containers with Jekyll Liquid include partials while preserving the dynamic fetch engine, Last-Modified HTTP date stamp script, and WebP image tags.
   • 28/09/2026: Configured lang_es_url and lang_en_url YAML front matter variables across contact.html, contacto.html, news.html, and noticias.html to enable smooth header language switching without defaulting to fallback targets. Support for explicit date tag DATE: DD Mon with HTTP Last-Modified fallback.
   • 03/11/2026: Integrated MailerLite Universal script and News & Views subscription call-out box.
-  • 19/12/2026: Moved subscription call-out styling to styles.css, added ontouchstart for mobile press feedback, and replaced Account ID with EN MailerLite Form ID.
+  • 19/12/2026: Moved subscription call-out styling to styles.css, added ontouchstart for mobile press feedback, and replaced Account ID with EN MailerLite Form ID. Added Flickr Atom Feed functionality.
   
 -->
 <!DOCTYPE html>
@@ -34,6 +34,10 @@ lang_es_url: noticias.html#noticias-es
 		ml('account', '2765262');
 	</script>
 	<!-- End MailerLite Universal -->
+	
+	<link rel="alternate" type="application/atom+xml" title="MarkOWiHu Flickr Feed" href="https://www.flickr.com/services/feeds/photos_public.gne?id=165456072@N02&amp;lang=en-us&amp;format=atom">
+	
+	
 </head>
 <body>
 
